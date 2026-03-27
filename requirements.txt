@@ -1,0 +1,5 @@
+faster-whisper>=1.0.0
+sounddevice>=0.4.0
+pyperclip>=1.8.0
+keyboard>=0.13.0
+numpy>=1.20.0
